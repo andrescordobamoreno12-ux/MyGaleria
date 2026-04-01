@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=yes">
+<title>Galería Yeff_hur | Elegancia Visual</title>
+<link rel="icon" href="gallery/logo.jpeg" type="image/jpeg">
+<!-- Font Awesome 6 (light icons) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<!-- Hammer.js para gestos táctiles -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/hammer.js/2.0.8/hammer.min.js"></script>
+<link rel="stylesheet" href="style.css">
+<style>
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo-area">
+        <img src="gallery/logo.jpeg" alt="Logo Galería" class="page-logo">
+        <span>Galería <a href="https://www.tiktok.com/search?q=yeff_hur&t=1775017365046">Yeff_hur</a></span>
+    </div>
+    <div class="header-badge">
+        <span><i class="fas fa-hand-peace"></i> Explora | Te gusta alguno de mis trabajos?</span>
+        <span><i class="fas fa-images"></i>Mi galeria 😁</span>
+    </div>
+</header>
+
+<div class="container">
+    <div id="muroDinamico" class="gallery-wall"></div>
+</div>
+
+<!-- MODAL ZOOM -->
+<div id="zoomModal" class="zoom-modal">
+    <button class="close-zoom" id="closeZoomBtn"><i class="fas fa-times"></i></button>
+    <div class="zoom-container">
+        <div class="zoom-image-wrapper" id="zoomImageWrapper">
+            <img id="zoomImage" class="zoom-image" alt="vista ampliada">
+        </div>
+        <div class="zoom-description-area">
+            <div id="zoomDescription" class="zoom-description"><i class="fas fa-camera"></i> Sin descripción</div>
+        </div>
+    </div>
+    <div class="swipe-indicator"><i class="fas fa-arrow-down"></i> Desliza hacia abajo para cerrar</div>
+</div>
+
+<!-- MODAL CARRUSEL -->
+<div id="carouselModal" class="carousel-modal">
+    <div class="carousel-container">
+        <button class="close-car" id="closeCarBtn"><i class="fas fa-times"></i></button>
+        <div class="carousel-frame" id="carouselFrame">
+            <button class="carousel-btn prev-car" id="prevCarBtn"><i class="fas fa-chevron-left"></i></button>
+            <img id="carouselMainImg" class="carousel-img" alt="carrusel">
+            <button class="carousel-btn next-car" id="nextCarBtn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="carousel-info">
+            <div class="car-counter" id="carCounter">0 / 0</div>
+            <div class="carousel-description-area">
+                <div id="carouselDescription" class="carousel-description"><i class="fas fa-images"></i> Colección de arte visual</div>
+            </div>
+        </div>
+    </div>
+    <div class="swipe-indicator"><i class="fas fa-arrow-down"></i> Desliza hacia abajo para cerrar</div>
+</div>
+
+<footer>
+    <div class="footer-video-container">
+        <video id="footerVideo" class="footer-video" muted playsinline preload="auto">
+            <source src="gallery/Video Bienvenidos Introducción De Taller Dinámico Negro Y Blanco.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+        <div class="video-message" id="videoMessage">
+            <span><i class="fas fa-play-circle"></i> Descubre la esencia de Yeff_hur...</span>
+        </div>
+        <div id="contactButtons" class="contact-buttons-container">
+            <div class="contact-buttons-wrapper">
+                <div class="phone-number" id="phoneNumberBtn">
+                    <i class="fab fa-whatsapp"></i> +57 3126267355
+                </div>
+                <div class="social-buttons">
+                    <div class="social-icon whatsapp" data-link="https://wa.me/573126267355">
+                        <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+                    </div>
+                    <div class="social-icon facebook" data-link="https://www.facebook.com/BluszitsART">
+                        <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+                    </div>
+                    <div class="social-icon tiktok" data-link="https://www.tiktok.com/@yeff_hur">
+                        <img src="https://cdn-icons-png.flaticon.com/512/3046/3046126.png" alt="TikTok">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="funciones.js"></script>
+</body>
+</html>
